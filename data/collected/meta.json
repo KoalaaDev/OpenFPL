@@ -1,15 +1,15 @@
 {
- "availability_changes": 0,
+ "availability_changes": 7,
  "ffscout": {
   "lineups": 0,
   "news": 107
  },
- "lineups": 132,
+ "lineups": 110,
  "next_gw": 13,
- "observed_utc": "2026-11-28T13:21:11.544949+00:00",
+ "observed_utc": "2026-11-28T22:31:25.074003+00:00",
  "ownership": "gw13.csv",
  "picks": [],
  "season": "2026-27",
- "snapshot": "20261128T1321_gw13.csv.gz",
- "sportsgambler": 0
+ "snapshot": "20261128T2231_gw13.csv.gz",
+ "sportsgambler": 77
 }
