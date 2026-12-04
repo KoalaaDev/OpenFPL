@@ -6,10 +6,10 @@
   "2026-08-10T14:03:30.089007Z"
  ],
  "101282": [
-  "a",
-  1.0,
-  null,
-  "2026-10-31T18:00:09.584315Z"
+  "d",
+  0.75,
+  "Head injury - 75% chance of playing",
+  "2026-12-04T18:30:05.945586Z"
  ],
  "105666": [
   "a",
@@ -450,10 +450,10 @@
   "2026-08-14T22:00:07.214508Z"
  ],
  "176420": [
-  "a",
-  null,
-  null,
-  null
+  "d",
+  0.5,
+  "Knee injury - 50% chance of playing",
+  "2026-12-04T14:30:06.267186Z"
  ],
  "17761": [
   "s",
@@ -486,9 +486,9 @@
   "2026-08-10T14:03:50.769483Z"
  ],
  "180974": [
-  "i",
-  0.0,
-  "Unspecified injury - Unknown return date",
+  "d",
+  0.5,
+  "Unspecified injury - 50% chance of playing",
   "2026-11-05T16:57:40.468946Z"
  ],
  "183015": [
@@ -858,9 +858,9 @@
   "2026-11-16T19:00:05.480350Z"
  ],
  "215379": [
-  "d",
-  0.75,
-  "Hip injury - 75% chance of playing",
+  "a",
+  1.0,
+  null,
   "2026-12-02T21:30:06.372340Z"
  ],
  "215413": [
@@ -912,10 +912,10 @@
   "2026-09-02T16:03:25.710518Z"
  ],
  "218543": [
-  "a",
-  null,
-  null,
-  null
+  "i",
+  0.0,
+  "Hamstring injury - Unknown return date",
+  "2026-12-04T14:30:06.538624Z"
  ],
  "218997": [
   "a",
@@ -1116,9 +1116,9 @@
   null
  ],
  "227444": [
-  "d",
-  0.75,
-  "Illness - 75% chance of playing",
+  "a",
+  1.0,
+  null,
   "2026-12-02T19:30:06.130822Z"
  ],
  "229164": [
@@ -1135,8 +1135,8 @@
  ],
  "230001": [
   "d",
-  0.5,
-  "Illness - 50% chance of playing",
+  0.75,
+  "Illness - 75% chance of playing",
   "2026-11-30T16:30:06.615649Z"
  ],
  "230650": [
@@ -1506,9 +1506,9 @@
   "2026-11-21T16:30:05.729405Z"
  ],
  "432714": [
-  "d",
-  0.75,
-  "Hamstring injury - 75% chance of playing",
+  "i",
+  0.0,
+  "Hamstring injury - Expected back 2 Jan",
   "2026-12-02T20:00:06.129898Z"
  ],
  "432720": [
@@ -1868,7 +1868,7 @@
  "451340": [
   "i",
   0.0,
-  "Hamstring injury - Expected back 5 Dec",
+  "Hamstring injury - Unknown return date",
   "2026-07-24T18:30:10.661894Z"
  ],
  "451490": [
@@ -1980,9 +1980,9 @@
   "2026-09-17T14:30:09.823731Z"
  ],
  "463936": [
-  "i",
-  0.0,
-  "Ankle injury - Unknown return date",
+  "a",
+  1.0,
+  null,
   "2026-09-26T05:30:09.245832Z"
  ],
  "463981": [
@@ -2070,9 +2070,9 @@
   "2026-11-05T18:30:07.925529Z"
  ],
  "467779": [
-  "d",
-  0.75,
-  "Ankle injury - 75% chance of playing",
+  "a",
+  1.0,
+  null,
   "2026-11-29T18:30:05.336382Z"
  ],
  "469142": [
@@ -2222,7 +2222,7 @@
  "481655": [
   "i",
   0.0,
-  "Hamstring injury - Unknown return date",
+  "Hamstring injury - Expected back 13 Dec",
   "2026-11-16T19:00:05.154377Z"
  ],
  "482442": [
@@ -2336,7 +2336,7 @@
  "487992": [
   "i",
   0.0,
-  "Hamstring injury - Expected back 2 Jan",
+  "Hamstring injury - Expected back 13 Dec",
   "2026-10-10T18:00:10.750593Z"
  ],
  "488024": [
@@ -3546,10 +3546,10 @@
   "2026-09-02T15:41:07.376544Z"
  ],
  "606930": [
-  "a",
-  1.0,
-  null,
-  "2026-11-16T19:00:05.574151Z"
+  "d",
+  0.75,
+  "Head injury - 75% chance of playing",
+  "2026-12-04T18:30:06.286524Z"
  ],
  "607464": [
   "a",
@@ -3618,9 +3618,9 @@
   null
  ],
  "613221": [
-  "i",
-  0.0,
-  "Foot injury - Unknown return date",
+  "d",
+  0.75,
+  "Foot injury - 75% chance of playing",
   "2026-11-29T14:30:06.094566Z"
  ],
  "613804": [
