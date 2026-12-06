@@ -192,10 +192,10 @@
   null
  ],
  "149484": [
-  "a",
-  null,
-  null,
-  null
+  "d",
+  0.75,
+  "Hamstring injury - 75% chance of playing",
+  "2026-12-06T10:00:05.141137Z"
  ],
  "149929": [
   "u",
@@ -486,9 +486,9 @@
   "2026-08-10T14:03:50.769483Z"
  ],
  "180974": [
-  "d",
-  0.5,
-  "Unspecified injury - 50% chance of playing",
+  "a",
+  1.0,
+  null,
   "2026-11-05T16:57:40.468946Z"
  ],
  "183015": [
@@ -624,9 +624,9 @@
   "2026-08-15T16:30:07.029928Z"
  ],
  "200834": [
-  "d",
-  0.75,
-  "Leg injury - 75% chance of playing",
+  "a",
+  1.0,
+  null,
   "2026-12-02T21:30:06.432169Z"
  ],
  "201595": [
@@ -1184,7 +1184,7 @@
  "232185": [
   "i",
   0.0,
-  "Groin injury - Expected back 5 Dec",
+  "Groin injury - Expected back 13 Dec",
   "2026-10-27T10:30:09.385934Z"
  ],
  "232351": [
@@ -1322,7 +1322,7 @@
  "243298": [
   "i",
   0.0,
-  "Calf injury - Expected back 5 Dec",
+  "Calf injury - Expected back 12 Dec",
   "2026-11-22T16:30:05.520808Z"
  ],
  "243413": [
@@ -1520,7 +1520,7 @@
  "432830": [
   "i",
   0.0,
-  "Knee injury - Expected back 5 Dec",
+  "Knee injury - Expected back 12 Dec",
   "2026-11-16T19:00:05.204970Z"
  ],
  "432987": [
@@ -1949,6 +1949,12 @@
   null,
   "2026-07-23T12:01:23.289376Z"
  ],
+ "462491": [
+  "a",
+  null,
+  null,
+  null
+ ],
  "462635": [
   "i",
   0.0,
@@ -2132,7 +2138,7 @@
  "472713": [
   "i",
   0.0,
-  "Hamstring injury - Expected back 5 Dec",
+  "Hamstring injury - Expected back 12 Dec",
   "2026-11-17T11:00:05.107723Z"
  ],
  "472739": [
@@ -2960,7 +2966,7 @@
  "543295": [
   "i",
   0.0,
-  "Lack of match fitness - Expected back 5 Dec",
+  "Lack of match fitness - Expected back 12 Dec",
   "2026-07-23T12:01:23.384798Z"
  ],
  "543968": [
@@ -3443,6 +3449,12 @@
   "Unspecified injury - Unknown return date",
   "2026-09-14T14:00:09.985723Z"
  ],
+ "595085": [
+  "a",
+  null,
+  null,
+  null
+ ],
  "595480": [
   "a",
   null,
@@ -3618,9 +3630,9 @@
   null
  ],
  "613221": [
-  "d",
-  0.75,
-  "Foot injury - 75% chance of playing",
+  "a",
+  1.0,
+  null,
   "2026-11-29T14:30:06.094566Z"
  ],
  "613804": [
@@ -3950,7 +3962,7 @@
  "75115": [
   "i",
   0.0,
-  "Ankle injury - Expected back 5 Dec",
+  "Ankle injury - Expected back 12 Dec",
   "2026-11-28T16:30:05.448452Z"
  ],
  "76357": [
