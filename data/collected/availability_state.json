@@ -31,8 +31,8 @@
  ],
  "106760": [
   "d",
-  0.5,
-  "Unspecified injury - 50% chance of playing",
+  0.75,
+  "Unspecified injury - 75% chance of playing",
   "2026-12-05T22:30:06.051830Z"
  ],
  "106921": [
@@ -1002,10 +1002,10 @@
   "2026-08-17T13:49:05.465401Z"
  ],
  "221820": [
-  "a",
-  1.0,
-  null,
-  "2026-10-31T14:00:08.592593Z"
+  "d",
+  0.75,
+  "Unspecified injury - 75% chance of playing",
+  "2026-12-07T15:00:06.115927Z"
  ],
  "222018": [
   "u",
@@ -3096,9 +3096,9 @@
   "2026-07-23T12:01:23.879434Z"
  ],
  "550864": [
-  "d",
-  0.5,
-  "Hamstring injury - 50% chance of playing",
+  "i",
+  0.0,
+  "Hamstring injury - Unknown return date",
   "2026-12-05T17:00:06.700257Z"
  ],
  "551050": [
