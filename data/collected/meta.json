@@ -6,10 +6,10 @@
  },
  "lineups": 0,
  "next_gw": 17,
- "observed_utc": "2026-12-25T02:40:18.795477+00:00",
+ "observed_utc": "2026-12-25T11:40:53.494648+00:00",
  "ownership": "gw17.csv",
  "picks": [],
  "season": "2026-27",
- "snapshot": "20261225T0240_gw17.csv.gz",
- "sportsgambler": 0
+ "snapshot": "20261225T1140_gw17.csv.gz",
+ "sportsgambler": 99
 }
