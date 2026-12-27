@@ -775,8 +775,8 @@
  ],
  "209365": [
   "d",
-  0.75,
-  "Unspecified injury - 75% chance of playing",
+  0.25,
+  "Unspecified injury - 25% chance of playing",
   "2026-12-13T19:00:06.276940Z"
  ],
  "209400": [
@@ -2028,10 +2028,10 @@
   "2026-07-23T12:01:23.532635Z"
  ],
  "465642": [
-  "a",
-  null,
-  null,
-  null
+  "d",
+  0.75,
+  "Head injury - 75% chance of playing",
+  "2026-12-27T08:30:06.152378Z"
  ],
  "465680": [
   "a",
