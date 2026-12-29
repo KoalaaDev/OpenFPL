@@ -540,9 +540,9 @@
   "2026-12-12T14:30:05.953302Z"
  ],
  "193278": [
-  "i",
-  0.0,
-  "Concussion - Expected back 29 Dec",
+  "d",
+  0.25,
+  "Concussion - 25% chance of playing",
   "2026-12-23T12:00:06.636171Z"
  ],
  "194010": [
@@ -672,10 +672,10 @@
   "2026-11-29T16:30:05.064448Z"
  ],
  "204561": [
-  "a",
-  1.0,
-  null,
-  "2026-11-15T17:00:06.045512Z"
+  "d",
+  0.75,
+  "Knee injury - 75% chance of playing",
+  "2026-12-28T16:00:06.987772Z"
  ],
  "204580": [
   "a",
@@ -1046,7 +1046,7 @@
  "223340": [
   "i",
   0.0,
-  "Thigh injury - Expected back 30 Dec",
+  "Thigh injury - Expected back 2 Jan",
   "2026-10-21T20:30:09.540957Z"
  ],
  "223434": [
@@ -1404,10 +1404,10 @@
   null
  ],
  "247348": [
-  "a",
-  null,
-  null,
-  null
+  "d",
+  0.75,
+  "Knee injury - 75% chance of playing",
+  "2026-12-28T16:00:06.571461Z"
  ],
  "247412": [
   "a",
@@ -1446,9 +1446,9 @@
   null
  ],
  "250199": [
-  "d",
-  0.75,
-  "Muscular injury - 75% chance of playing",
+  "a",
+  1.0,
+  null,
   "2026-10-24T13:00:08.751863Z"
  ],
  "40383": [
@@ -3948,10 +3948,10 @@
   null
  ],
  "67089": [
-  "a",
-  null,
-  null,
-  null
+  "i",
+  0.0,
+  "Unspecified injury - Expected back 3 Jan",
+  "2026-12-28T16:00:06.892853Z"
  ],
  "671103": [
   "a",
