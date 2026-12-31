@@ -2002,3 +2002,4 @@
 {"chance_next": 0.5, "code": 638411, "news": "Unspecified injury - 50% chance of playing", "news_added": "2026-12-30T23:30:06.572698Z", "observed_utc": "2026-12-31T02:51:46.442184+00:00", "player_id": 612, "season": "2026-27", "status": "d", "web_name": "Methalie"}
 {"chance_next": null, "code": 578589, "news": null, "news_added": null, "observed_utc": "2026-12-31T02:51:46.442184+00:00", "player_id": 694, "season": "2026-27", "status": "a", "web_name": "Kindon"}
 {"chance_next": null, "code": 610820, "news": null, "news_added": null, "observed_utc": "2026-12-31T02:51:46.442184+00:00", "player_id": 695, "season": "2026-27", "status": "a", "web_name": "Scott"}
+{"chance_next": 0.25, "code": 456512, "news": "Thigh injury - 25% chance of playing", "news_added": "2026-12-30T20:00:07.158787Z", "observed_utc": "2026-12-31T12:33:23.304704+00:00", "player_id": 483, "season": "2026-27", "status": "d", "web_name": "Ndoye"}
