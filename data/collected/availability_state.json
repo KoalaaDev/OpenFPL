@@ -1044,9 +1044,9 @@
   "2026-10-19T13:00:10.543876Z"
  ],
  "223340": [
-  "i",
-  0.0,
-  "Thigh injury - Expected back 2 Jan",
+  "d",
+  0.5,
+  "Thigh injury - 50% chance of playing",
   "2026-10-21T20:30:09.540957Z"
  ],
  "223434": [
@@ -2204,7 +2204,7 @@
  "480455": [
   "d",
   0.75,
-  "Leg injury - 75% chance of playing",
+  "Knee injury - 75% chance of playing",
   "2027-01-01T21:30:06.382611Z"
  ],
  "480457": [
@@ -3006,9 +3006,9 @@
   "2026-08-25T14:04:09.529320Z"
  ],
  "547027": [
-  "d",
-  0.5,
-  "Unspecified injury - 50% chance of playing",
+  "i",
+  0.0,
+  "Unspecified injury - Unknown return date",
   "2026-12-30T19:00:07.609742Z"
  ],
  "547037": [
@@ -3600,9 +3600,9 @@
   null
  ],
  "608181": [
-  "d",
-  0.5,
-  "Lack of match fitness - 50% chance of playing",
+  "i",
+  0.0,
+  "Lack of match fitness - Expected back 5 Jan",
   "2026-07-23T12:01:23.432796Z"
  ],
  "608227": [
